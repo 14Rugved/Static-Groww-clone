@@ -6,7 +6,7 @@ import StockCard from './components/StockCard';
 import MutualFundCard from './components/MutualFundCard';
 import SIPCalculator from './components/SIPCalculator';
 import Investments from './components/Investments';
-import { ChevronRight, ArrowRight, PieChart, Calculator, TrendingUp, Globe, Coins, Landmark, ShieldCheck, Zap } from 'lucide-react';
+import { ChevronRight, ArrowRight, PieChart, Calculator, TrendingUp, Globe, Coins, Landmark, ShieldCheck } from 'lucide-react';
 
 const App: React.FC = () => {
   const [mainTab, setMainTab] = React.useState<'explore' | 'investments'>('explore');
